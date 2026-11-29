@@ -15,7 +15,7 @@ const elements = {
   closeDialog: document.querySelector('#closeDialogBtn')
 };
 
-const popularQueries = ['Lionel Messi', 'Cristiano Ronaldo', 'Kylian Mbappé'];
+const popularQueries = ['Lionel Messi', 'Cristiano Ronaldo', 'Kylian Mbappé', 'Lamine Yamal', 'Jude Bellingham', 'Mohammed Salah'];
 let favorites = loadFavorites();
 let lastPlayers = [];
 let searchTimer;
