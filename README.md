@@ -1,23 +1,35 @@
-# FootScout 
+# FootScout
 
-A simple, mobile-first web app to search for soccer players using TheSportsDB API.
+A mobile-first soccer player discovery app built with vanilla HTML, CSS, and JavaScript.
 
-### Features
-- Live player search by name
-- Shows player photo, name, current club
-- Filters out non-soccer results automatically  
-- Responsive design for Android/iOS
-- Built with vanilla HTML, CSS, and JavaScript - zero dependencies
+## Features
 
-### Tech Stack
-- HTML5 + CSS3 + Vanilla JS
-- TheSportsDB API v1
-- Mobile-first responsive layout
+- Live player search through TheSportsDB
+- Popular player discovery
+- Soccer-only result filtering
+- Player detail profiles
+- Favorites persisted with `localStorage`
+- Loading, empty, and error states
+- Responsive mobile and desktop layout
+- Keyboard and screen-reader friendly controls
 
-### Limits
-Uses TheSportsDB free tier: 100 requests/month. No stats, goals, or trophies - only basic player bio data.
+## Run locally
 
-### Roadmap
-- [ ] Player detail page
-- [ ] Save favorites to localStorage
-- [ ] Upgrade to API-Football for stats# FootScout
+Serve the repository from a local static server:
+
+```bash
+python3 -m http.server 8080
+```
+
+Then open `http://localhost:8080`.
+
+## Tech stack
+
+- HTML5
+- Modern CSS
+- Vanilla JavaScript
+- [TheSportsDB API](https://www.thesportsdb.com/api.php)
+
+## API limits
+
+The public free tier is suitable for development but may have request limits. Basic player search fields and profile information are used only; advanced statistics require a paid API provider.

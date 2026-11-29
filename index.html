@@ -1,47 +1,51 @@
 <!DOCTYPE html>
-<html>
-
+<html lang="en">
 <head>
-   <meta charset="UTF-8">
-   <meta name="viewport" content="width=device-width, initial-scale=1">
-   <title>FutBall Manager</title>
-   <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0f17">
+  <meta name="description" content="Search soccer players and save your favorites with FootScout.">
+  <title>FootScout — Soccer Player Search</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
-
 <body>
-   <div class="container">
-      <h2 class="app-name" style="color: #E9EDF2;" >Futball Manager </h2>
-      <input 
-         type="text" 
-         name="search" 
-         class="searchInput"
-         placeholder = "Search for players.."
-      >
-      <button class="search-icon" type="submit">🔍</button>
-      <div class="populars">
-         <h4> Popular Searches..</h4>
-         <div class="popular-players">
-            <div class="player-card">
-               <img src="mock-images/player-img3.jpg" alt="player image" width="90" height="120"/>
-               <p class="player-infos">
-                     Lionel Messi 
-               </p>
-            </div>
-            <div class="player-card">
-               <img src="mock-images/player-img3.jpg" alt="player image" width="90" height="120"/>
-               <p class="player-infos">
-                     Chritiano Ronaldo
-               </p>
-            </div>
-            <div class="player-card">
-               <img src="mock-images/player-img.jpg" alt="player image" width="90" height="120"/>
-               <p class="player-infos">
-                     Kylian Mbappe
-               </p>
-            </div>
-         </div>
-      </div>
-   </div>
-</body>
+  <main class="app-shell">
+    <header class="app-header">
+      <a class="brand" href="#" aria-label="FootScout home">
+        <span class="brand-mark" aria-hidden="true">FS</span>
+        <span>FootScout</span>
+      </a>
+      <button id="favoritesBtn" class="icon-button" type="button" aria-label="Show favorites" aria-pressed="false">
+        <span aria-hidden="true">★</span>
+        <span id="favoriteCount" class="badge">0</span>
+      </button>
+    </header>
 
+    <section class="hero" aria-labelledby="pageTitle">
+      <p class="eyebrow">Player discovery</p>
+      <h1 id="pageTitle">Find your next football hero</h1>
+      <form id="searchForm" class="search-box" role="search">
+        <label class="sr-only" for="searchInput">Search for a player</label>
+        <span class="search-symbol" aria-hidden="true">⌕</span>
+        <input id="searchInput" name="search" type="search" autocomplete="off" placeholder="Search players..." minlength="2">
+        <button id="searchBtn" type="submit">Search</button>
+      </form>
+    </section>
+
+    <section class="content-section" aria-labelledby="sectionTitle">
+      <div class="section-heading">
+        <h2 id="sectionTitle">Popular searches</h2>
+        <button id="clearSearchBtn" class="text-button" type="button" hidden>Clear search</button>
+      </div>
+      <div id="status" class="status" role="status" aria-live="polite"></div>
+      <div id="results" class="player-grid"></div>
+    </section>
+  </main>
+
+  <dialog id="playerDialog" class="player-dialog">
+    <button id="closeDialogBtn" class="dialog-close" type="button" aria-label="Close player details">×</button>
+    <div id="dialogContent"></div>
+  </dialog>
+</body>
 </html>
