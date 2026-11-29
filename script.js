@@ -1,4 +1,4 @@
-const API_URL = 'https://www.thesportsdb.com/api/v1/json/3/searchplayers.php';
+const API_URL = 'https://www.thesportsdb.com/api/v1/json/123/searchplayers.php';
 
 const elements = {
   form: document.querySelector('#searchForm'),
